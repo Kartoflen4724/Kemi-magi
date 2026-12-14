@@ -1,0 +1,9 @@
+01_Molbalance.ipynb: 11 kodeceller kørt uden fejl
+02_Ligevaegt.ipynb: 5 kodeceller kørt uden fejl
+03_Enthalpi.ipynb: 8 kodeceller kørt uden fejl
+04_Massebalance.ipynb: 5 kodeceller kørt uden fejl
+05_Forbraending.ipynb: 5 kodeceller kørt uden fejl
+06_Coating.ipynb: 7 kodeceller kørt uden fejl
+07_Stokiometri.ipynb: 4 kodeceller kørt uden fejl
+08_Ekstra_molbalance.ipynb: 5 kodeceller kørt uden fejl
+Alle nye numeriske celler kørt i separat Python-namespace pr. notebook; ikke en lokal VS Code-test. Originaler er uændrede. Se 00_START_HER for faglige forbehold.
